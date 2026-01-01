@@ -1076,5 +1076,5 @@ class LaneAssistApplication:
 
 # Ana çalıştırma
 if __name__ == "__main__":
-    app = LaneAssistApplication("proje_video.mp4")
+    app = LaneAssistApplication(0)
     app.run()
